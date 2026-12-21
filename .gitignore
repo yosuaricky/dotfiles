@@ -1,0 +1,34 @@
+# --- Secrets & Keys ---
+*.env
+*.secret
+*.pem
+*.key
+*id_rsa*
+*id_ed25519*
+*credentials*
+*token*
+
+# --- Local / Machine-Specific Overrides ---
+*.local
+local.fish
+*.bak
+*.backup
+
+# --- Fish Shell State ---
+fish/fish_variables
+fish_variables
+
+# --- Editors & Swap Files (Neovim / LazyVim) ---
+*.swp
+*.swo
+*~
+.netrwhist
+nvim/.netrwhist
+nvim/plugin/packer_compiled.lua
+nvim/spell/*.spl
+
+# --- OS / Cache / Logs ---
+.DS_Store
+Thumbs.db
+*.log
+*.cache
