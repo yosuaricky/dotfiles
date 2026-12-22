@@ -1,8 +1,6 @@
 fish_add_path -g ~/.local/bin
 if status is-interactive
     # Commands to run in interactive sessions can go here
-    set -g fish_greeting
-    fastfetch
 
     # Initialize Starship prompt
     starship init fish | source
@@ -11,9 +9,7 @@ if status is-interactive
     zoxide init fish | source
 
     # Initialize fnm
-    if type -q fnm
-        fnm env --use-on-cd --shell fish | source
-    end
+    fnm env --use-on-cd --shell fish | source
 
     # Set fzf theme
     set -gx FZF_DEFAULT_OPTS "--color=bg+:#313244,bg:#1e1e2e,spinner:#f5e0dc,hl:#f38ba8 --color=fg:#cdd6f4,header:#f38ba8,info:#cba6f7,pointer:#f5e0dc --color=marker:#b4befe,fg+:#cdd6f4,prompt:#cba6f7,hl+:#f38ba8 --color=selected-bg:#45475a --color=border:#6c7086,label:#cdd6f4 --multi"
