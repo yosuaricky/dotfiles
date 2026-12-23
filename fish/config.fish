@@ -27,5 +27,5 @@ if status is-interactive
     alias lg="lazygit"
 
     # Abbreviation
-    abbr -a upd 'sudo pacman -Syu'
+    abbr -a upd 'sudo pacman -Syu && rustup update'
 end
