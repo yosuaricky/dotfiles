@@ -21,7 +21,7 @@ if status is-interactive
     alias v="nvim"
     alias ls="eza --icons --group-directories-first"
     alias ll="eza -la --icons --group-directories-first --git"
-    alias lt="eza --tree --level=2 --icons"
+    alias lt="eza --tree --level=2 --icons=auto"
     alias cat="bat --paging=never"
     alias top="btop"
     alias lg="lazygit"

@@ -1,0 +1,29 @@
+#!/usr/bin/env fish
+
+set -l dotfiles "$HOME/Projects/dotfiles"
+
+function link --argument-names src dest
+    if not test -e "$src"
+        echo "Skipped $src (not found in dotfiles)"
+        return
+    end
+
+    # Back up an existing real file/folder (not a symlink) before linking
+    mkdir -p (dirname "$dest")
+    if test -e "$dest"; and not test -L "$dest"
+        mv "$dest" "$dest.BAK"
+        echo "Backed up $dest -> $dest.BAK"
+    end
+
+    ln -sfn "$src" "$dest"
+    echo "Linked $dest -> $src"
+end
+
+# Add your files or folders here:
+link "$dotfiles/fish/config.fish" "$HOME/.config/fish/config.fish"
+link "$dotfiles/fish/fish_greeting.fish" "$HOME/.config/fish/functions/fish_greeting.fish"
+link "$dotfiles/fish/syshealth.fish" "$HOME/.config/fish/functions/syshealth.fish"
+link "$dotfiles/ghostty/config.ghostty" "$HOME/.config/ghostty/config.ghostty"
+link "$dotfiles/starship/starship.toml" "$HOME/.config/starship.toml"
+link "$dotfiles/fastfetch/config.jsonc" "$HOME/.config/fastfetch/config.jsonc"
+link "$dotfiles/fastfetch/thinkpad.txt" "$HOME/.config/fastfetch/thinkpad.txt"
