@@ -56,5 +56,5 @@ theme = Catppuccin Mocha
 custom-shader = shaders/boo-cursor.glsl
 font-family = "CaskaydiaCove Nerd Font"
 font-feature = ss01, ss02, ss19
-background-opacity = 0.85
-background-blur = true
+# background-opacity = 0.85
+# background-blur = true
