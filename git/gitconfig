@@ -1,0 +1,14 @@
+[user]
+	name = yosuaricky
+	email = yosuaricky@2606@gmail.com
+[init]
+	defaultBranch = main
+[color]
+	ui = auto
+[include]
+    path = ~/.config/delta/themes/catppuccin.gitconfig
+[core]
+    pager = delta
+[delta]
+    features = catppuccin-mocha
+

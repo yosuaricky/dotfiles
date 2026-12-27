@@ -28,3 +28,7 @@ gui:
       - '#cdd6f4'
     authorColors:
       '*': '#b4befe'
+git:
+  diffRenderers:
+    - colorArg: always
+      command: delta --paging=never
