@@ -1,0 +1,27 @@
+default_profile = "default"
+
+[profiles.default]
+theme = "catppuccin-mocha"
+adapter = "duckdb"
+keymap_name = ["vscode", "vim_results"]
+
+# Vim-style hjkl navigation in the Results Viewer
+[[keymaps.vim_results]]
+keys = "h"
+action = "results_viewer.cursor_left"
+key_display = "h"
+
+[[keymaps.vim_results]]
+keys = "j"
+action = "results_viewer.cursor_down"
+key_display = "j"
+
+[[keymaps.vim_results]]
+keys = "k"
+action = "results_viewer.cursor_up"
+key_display = "k"
+
+[[keymaps.vim_results]]
+keys = "l"
+action = "results_viewer.cursor_right"
+key_display = "l"

@@ -36,3 +36,4 @@ link "$dotfiles/bat/Catppuccin-Mocha.tmTheme" "$HOME/.config/bat/themes/Catppucc
 link "$dotfiles/bat/config" "$HOME/.config/bat/config"
 link "$dotfiles/btop/catppuccin_mocha.theme" "$HOME/.config/btop/themes/catppuccin_mocha.theme"
 link "$dotfiles/btop/btop.conf" "$HOME/.config/btop/btop.conf"
+link "$dotfiles/harlequin/config.toml" "$HOME/.config/harlequin/config.toml"

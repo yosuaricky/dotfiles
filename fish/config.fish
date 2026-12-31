@@ -24,4 +24,5 @@ if status is-interactive
     alias cat="bat --paging=never"
     alias top="btop"
     alias lg="lazygit"
+    alias hq="harlequin"
 end

@@ -10,6 +10,7 @@ firefox
 fish
 fnm
 fprintd
+fuse2
 fwupd
 fzf
 ghostty
